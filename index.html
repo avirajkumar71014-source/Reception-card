@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>परिणयोत्सव - Rohan Sang Sneha - Design by Aviraj</title>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#6b1426;--wine2:#4a0c1a;--gold:#c9a24b;--blush:#f7e7e4;--cream:#fff8f3;--ink:#3a1a20}
+*{box-sizing:border-box;margin:0} body{background:var(--cream);color:var(--ink);font-family:Mukta,sans-serif;line-height:1.7;overflow-x:hidden}
+h1,h2,h3,.dv{font-family:"Tiro Devanagari Hindi",serif} .wrap{max-width:520px;margin:0 auto;padding:0 20px 60px}
+.hero{text-align:center;padding:30px 0 10px} .hero h1{font-size:48px;color:var(--wine);line-height:1.2}
+.cp{background:var(--blush);border:1.5px solid var(--gold);border-radius:18px;padding:20px 16px;margin-top:16px;text-align:center}
+.btn{display:inline-block;margin-top:12px;padding:11px 22px;border-radius:40px;background:var(--gold);color:var(--wine2);font-weight:700;text-decoration:none;border:none;cursor:pointer}
+.btn.alt{background:var(--wine);color:#f6e4c2} .card{background:linear-gradient(135deg,var(--wine),var(--wine2));color:#f6e4c2;border-radius:18px;padding:22px;text-align:center;margin-top:14px}
+.cdw{display:flex;gap:10px;justify-content:center;margin:14px 0} .cb{background:linear-gradient(135deg,var(--wine),var(--wine2));color:#f6e4c2;border-radius:14px;padding:12px 6px;min-width:66px;text-align:center} .cb b{display:block;font-size:26px;color:var(--gold)}
+section{margin-top:40px} section h2{font-size:30px;color:var(--wine);text-align:center;margin-bottom:16px}
+input,select{padding:10px 12px;border-radius:10px;border:1.5px solid var(--gold);font-size:16px}
+#lock{position:fixed;inset:0;z-index:100;background:linear-gradient(135deg,#6b1426,#4a0c1a);color:#f6e4c2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px}
+.wm{position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.05;font-size:20px;font-weight:700;transform:rotate(-25deg);display:flex;align-items:center;justify-content:center}
+.badge{position:fixed;top:8px;right:8px;z-index:30;background:var(--gold);color:#4a0c1a;font-size:12px;font-weight:700;padding:6px 10px;border-radius:20px}
+.themeBtn{padding:8px 12px;border-radius:20px;border:1.5px solid var(--gold);background:#fff;cursor:pointer;margin:4px}
+.gallery img{width:100%;border-radius:16px;border:3px solid var(--gold);margin-top:12px}
+.couple{display:flex;gap:12px} .couple div{flex:1;text-align:center} .couple img{width:100%;border-radius:16px;border:3px solid var(--gold);aspect-ratio:3/4;object-fit:cover}
+</style></head>
+<body>
+<div class="wm">Design by Aviraj • 8544094586 • AVIRAJ-2026-ROHAN-0912</div>
+<div class="badge" id="badge"></div>
+
+<!-- LOCK -->
+<div id="lock"><div style="font-size:50px">🔒</div><h2>Guest Code Daalein</h2><p>Ye card sirf aapke liye hai.<br>Demo Code: <b>1234</b><br>Ye link sirf 10 din ke liye hai.</p><input id="code" placeholder="Code - 1234"><br><button class="btn" onclick="checkCode()">Card Kholein</button><p id="err" style="color:#ffd166;margin-top:10px"></p><p style="font-size:13px;margin-top:12px">Apna Card Banwane Ke Liye - WhatsApp 8544094586 - Design by Aviraj</p></div>
+
+<div class="wrap">
+<div style="text-align:center;padding:12px"><span style="font-size:40px">🅰️</span><br><b>Aviraj • Presents</b> <span style="background:#c9a24b;padding:2px 8px;border-radius:10px;font-size:11px">DEMO CARD</span></div>
+
+<!-- LANGUAGE + THEME -->
+<div style="text-align:center"><button class="themeBtn" onclick="setLang('hi')">Hindi</button><button class="themeBtn" onclick="setLang('en')">English</button><button class="themeBtn" onclick="setLang('bho')">Bhojpuri</button><br>
+<button class="themeBtn" onclick="setTheme('#6b1426','#c9a24b')">Rose Gold</button><button class="themeBtn" onclick="setTheme('#8e1a4a','#f0a0b0')">Pink</button><button class="themeBtn" onclick="setTheme('#1a2a6b','#c9a24b')">Royal Blue</button><button class="themeBtn" onclick="setTheme('#0f4d2e','#d4af37')">Emerald</button>
+<button class="themeBtn" onclick="toggleNight()">🌙 Day / Night</button></div>
+
+<div class="hero"><div>🙏 श्री गणेशाय नमः 🙏</div><p>वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</p><h1 id="title">परिणयोत्सव</h1><p id="sub">Rohan संग Sneha</p>
+<div class="cp"><div style="font-size:24px;color:var(--wine)" id="coupleLine">Rohan संग Sneha</div><p>18 January 2027 • Maa Sharda Marriage Hall, Katra Bazar, Patna City</p><p style="font-size:13px;color:#888">Demo Couple - Aapki photo yahan lagegi</p></div></div>
+
+<div class="couple"><div><img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&q=80" alt="Dulha"><b>Rohan - Dulha</b></div><div><img src="https://images.unsplash.com/photo-1610173826608-bd1f53a52db1?w=600&q=80" alt="Dulhan"><b>Sneha - Dulhan</b></div></div>
+
+<section><h2>⏳ Countdown</h2><div class="cdw" id="cd"></div><p id="shayari" style="text-align:center;color:var(--wine);font-weight:600"></p></section>
+
+<section><h2>🗓️ Shubh Muhurat</h2>
+<div class="card"><b>17 Jan 2027</b><br>Haldi / Mehndi</div>
+<div class="card"><b>18 Jan 2027 - Shubh Vivah</b><br>Barat 7 PM - Katra Bazar se Vishnu Mandir, Sabalpur</div>
+<div class="card"><b>20 Jan 2027 - Reception</b><br>7 PM - Maa Sharda Marriage Hall</div></section>
+
+<section><h2>📍 Kaise Pahunche</h2><div class="card"><b>Maa Sharda Marriage Hall</b><p>Katra Bazar, Patna City</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Maa+Sharda+Marriage+Hall+Katra+Bazar+Patna+City" target="_blank">Google Map Me Kholein</a><br><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Maa+Sharda+Marriage+Hall+Katra+Bazar+Patna+City" target="_blank">Cab Book Karo</a></div></section>
+
+<section><h2>📸 Hamari Yaadein</h2><div class="gallery"><img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=800&q=80"><p style="text-align:center">Pre-Wedding • Demo Photo</p><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80"><p style="text-align:center">Mandap • Demo Photo</p></div></section>
+
+<section><h2>💌 Aashirvad Wall</h2><div class="card"><p id="blessList">• Ramesh ji - Bahut bahut badhai! ❤️<br>• Priya - Khush raho hamesha!</p><input id="bName" placeholder="Aapka Naam"><input id="bMsg" placeholder="Ek line likhein"><br><button class="btn" onclick="addBless()">Aashirvad Bhejo</button></div>
+<p style="text-align:center;margin-top:10px">👑 Top Blessers: 1. Ramesh 2. Priya 3. Amit</p></section>
+
+<section><h2>📩 RSVP</h2><div style="text-align:center"><label>Kitne log? <select id="cnt"><option>1</option><option>2</option><option>3</option><option>4</option></select></label><br><a class="btn" id="wa" href="https://wa.me/918541908515" target="_blank">WhatsApp Par Batayein</a> <a class="btn alt" href="tel:+918541908515">Call Karein</a><br><button class="btn alt" onclick="saveCal()">📅 Calendar Me Save Karo</button> <button class="btn" onclick="alert('Shagun ke liye UPI: aviraj@upi')">💸 Shagun Bhejo</button></div></section>
+
+<section><h2>💰 Package Chuniye</h2><div class="card">Basic - Rs.499<br>Simple Card</div><div class="card" style="border:3px solid var(--gold)">⭐ Premium - Rs.999 - YE WALA<br>Animated + Music + Map + RSVP</div><div class="card">Royal - Rs.1999<br>Video + Voice + Gallery</div></section>
+
+<div style="text-align:center;margin-top:30px"><p>Design ID: AVIRAJ-2026-ROHAN-0912<br>Original Aviraj Design - Copy Karna Mana Hai</p><a class="btn" href="https://wa.me/918544094586?text=Mujhe%20bhi%20aisa%20Premium%20card%20banwana%20hai" target="_blank">Mujhe Bhi Aisa Card Chahiye - Rs.999</a></div>
+</div>
+
+<script>
+function checkCode(){var v=document.getElementById('code').value.trim(); if(v==='1234'){document.getElementById('lock').style.display='none';} else {document.getElementById('err').textContent='Galat Code - Demo: 1234';}}
+(function(){var k='aviraj_first';var f=localStorage.getItem(k);if(!f){f=Date.now().toString();localStorage.setItem(k,f);}var days=Math.floor((Date.now()-parseInt(f))/(86400000));var left=10-days;var b=document.getElementById('badge');if(left<=0){document.getElementById('lock').innerHTML='<h2>Ye Card Expire Ho Gaya Hai</h2><p>10 Din Ka Demo Tha</p><a class=btn href=https://wa.me/918544094586>Naya Card Banwayein - 8544094586</a>';return;} if(b) b.textContent=left+' Din Baaki Hai • Design by Aviraj';})();
+var T=new Date('2027-01-18T19:00:00+05:30').getTime();function tick(){var s=Math.floor((T-Date.now())/1000);if(s<=0){document.getElementById('cd').innerHTML='Shubh Muhurat Aa Gaya 🙏';return;}var v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60];var l=['Din','Ghante','Minute','Second'];document.getElementById('cd').innerHTML=v.map(function(n,i){return '<div class=cb><b>'+n+'</b><span>'+l[i]+'</span></div>'}).join('');document.getElementById('shayari').textContent='Bas '+v[0]+' din baaki hai, dulhan ki mehndi ki khushboo aane lagi hai 💛';} tick();setInterval(tick,1000);
+function setTheme(w,g){document.documentElement.style.setProperty('--wine',w);document.documentElement.style.setProperty('--gold',g);}
+function toggleNight(){document.body.style.background=document.body.style.background==='rgb(20, 10, 15)'?'#fff8f3':'#140a0f';document.body.style.color=document.body.style.color==='white'?'#3a1a20':'white';}
+function setLang(l){if(l==='en'){document.getElementById('title').textContent='Wedding Celebration';document.getElementById('coupleLine').textContent='Rohan weds Sneha';}else if(l==='bho'){document.getElementById('title').textContent='Parinayotsav';document.getElementById('coupleLine').textContent='Rohan sang Sneha - Bhojpuri me badhai!';}else{document.getElementById('title').textContent='परिणयोत्सव';document.getElementById('coupleLine').textContent='Rohan संग Sneha';}}
+function addBless(){var n=document.getElementById('bName').value||'Mehman';var m=document.getElementById('bMsg').value||'Badhai ho!';document.getElementById('blessList').innerHTML+='<br>• '+n+' - '+m;alert('Dhanyavad! Aapka Aashirvad jud gaya.');}
+function saveCal(){var ics='BEGIN:VCALENDAR\nVERSION:2.0\nBEGIN:VEVENT\nDTSTART:20270118T133000Z\nSUMMARY:Rohan weds Sneha\nLOCATION:Maa Sharda Marriage Hall, Patna\nEND:VEVENT\nEND:VCALENDAR';var blob=new Blob([ics],{type:'text/calendar'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='shaadi.ics';a.click();}
+</script></body></html>
